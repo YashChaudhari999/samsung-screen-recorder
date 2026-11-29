@@ -4,49 +4,75 @@
 
 # Samsung Screen Recorder
 
-**A lightweight, native Android screen recorder built for Samsung devices — clean UI, no bloat, no ads.**
+**A lightweight, native Android screen recorder built for Samsung Galaxy & Android 7–16 — clean UI, zero ads, 100% offline.**
 
+[![Visit Official Website](https://img.shields.io/badge/Visit%20Website-S%20Recorder-7f64ed?style=for-the-badge&logo=vercel&logoColor=white)](https://s-recorder-website.vercel.app/)
 [![Download APK](https://img.shields.io/github/downloads/YashChaudhari999/samsung-screen-recorder/total?style=for-the-badge&logo=android&logoColor=white&color=4CAF50&label=Download%20APK)](https://github.com/YashChaudhari999/samsung-screen-recorder/releases/latest/download/samsung-screen-recorder.apk)
+
 [![License: Personal Use Only](https://img.shields.io/badge/License-Personal%20Use%20Only-ffbaff.svg?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android)](#)
+[![Platform](https://img.shields.io/badge/Platform-Android%207--16-3DDC84?style=flat-square&logo=android)](#)
 [![Release](https://img.shields.io/github/v/release/YashChaudhari999/samsung-screen-recorder?style=flat-square)](https://github.com/YashChaudhari999/samsung-screen-recorder/releases)
+[![Website Status](https://img.shields.io/badge/Website-Live-ffbaff?style=flat-square)](https://s-recorder-website.vercel.app/)
 [![Stars](https://img.shields.io/github/stars/YashChaudhari999/samsung-screen-recorder?style=flat-square)](https://github.com/YashChaudhari999/samsung-screen-recorder/stargazers)
 
-[Download](#-download) · [Features](#-features) · [Screenshots](#-screenshots) · [Installation](#-installation) · [Contributing](#-contributing) · [License](#-license)
+[Website](#-official-website--play-store-beta) · [Download](#-download) · [Features](#-features) · [Screenshots](#-screenshots) · [Installation](#-installation) · [Tech Stack](#-tech-stack) · [Contributing](#-contributing) · [License](#-license)
 
 </div>
+
+---
+
+## 🌐 Official Website & Play Store Beta
+
+Explore the interactive app showcase, try the live Quick Settings control preview, read technical architecture breakdowns, or join the **Google Play closed-beta waitlist** on the official S Recorder website:
+
+<div align="center">
+
+[![Open S Recorder Website](https://img.shields.io/badge/Open%20Website-s--recorder--website.vercel.app-7f64ed?style=for-the-badge&logo=vercel&logoColor=white)](https://s-recorder-website.vercel.app/)
+[![Join Google Play Beta](https://img.shields.io/badge/Google%20Play-Beta%20Waitlist-ffbaff?style=for-the-badge&logo=googleplay&logoColor=1a0e1a)](https://s-recorder-website.vercel.app/#waitlist)
+
+</div>
+
+| Section | What You'll Find | Direct Link |
+|---|---|---|
+| **Interactive Showcase** | Live UI preview (`Full` / `Partial Screen`, audio toggles), setup steps & FAQ | [s-recorder-website.vercel.app](https://s-recorder-website.vercel.app/) |
+| **Early-Access Waitlist** | Sign up to get notified as soon as Google Play closed testing opens | [Join Waitlist →](https://s-recorder-website.vercel.app/#waitlist) |
+| **Updates & Milestones** | Release history (`v1.0.0` – `v1.0.2`), Scoped Storage & GLES engineering notes | [/updates](https://s-recorder-website.vercel.app/updates) |
+| **Support & Setup Guide** | Quick Settings tile setup, Samsung Galaxy A/F/M & Android 10+ audio notes | [/support](https://s-recorder-website.vercel.app/support) |
+| **Privacy Policy** | 100% local processing details, zero-tracker pledge & permission breakdown | [/privacy](https://s-recorder-website.vercel.app/privacy) |
+| **Terms & License** | Responsible recording guidelines & Personal Use Only software terms | [/terms](https://s-recorder-website.vercel.app/terms) |
 
 ---
 
 
 ## 📥 Download
 
-Grab the latest signed APK directly — no Play Store account, no sign-up.
+Grab the latest signed APK directly or visit the website for beta rollout updates — no sign-up required.
 
 <div align="center">
 
-### [⬇️ Download Latest APK](https://github.com/YashChaudhari999/samsung-screen-recorder/releases/latest/download/samsung-screen-recorder.apk)
+### [⬇️ Download Latest APK (v1.0.2)](https://github.com/YashChaudhari999/samsung-screen-recorder/releases/latest/download/samsung-screen-recorder.apk) · [🌐 Visit Official Website](https://s-recorder-website.vercel.app/)
 
-*Requires Android 7.0 (Nougat) or higher · ~6 MB · No ads, no trackers*
+*Requires Android 7.0 – Android 16 · ~6.3 MB · No ads, no watermarks, no trackers*
 
 </div>
 
-> ⚠️ Since this app isn't distributed via the Play Store, you'll need to allow **"Install from unknown sources"** for your browser/file manager. See [Installation](#-installation) below.
+> ⚠️ While Play Store rollout is in progress, allow **"Install from unknown sources"** for your browser/file manager if installing the APK directly. See [Installation](#-installation) below.
 
 ---
 
 ## ✨ Features
 
-- 🎥 **Native screen recording** using Android's `MediaProjection` API
-- 🎨 **One UI–inspired interface** that feels right at home on Samsung devices
-- 📱 Responsive **portrait & landscape** layouts with accessible, prominent recording controls
-- 🎙️ Record with **internal audio, microphone, or both**
-- ⏸️ **Pause & resume** recordings on the fly
-- 🔒 **Screen lock session continuity** with automatic pause/resume and seamless multi-segment MP4 stitching
-- 🕒 On-screen countdown before recording starts
-- 📁 Auto-saves recordings to a dedicated folder for easy access
-- 🌙 Full **dark mode** support
-- 🚫 No ads, no unnecessary permissions, no background tracking
+- 🎥 **Native screen recording** powered by Android's `MediaProjection` and hardware `MediaCodec` (`AVC/H.264`)
+- ✂️ **GPU partial-screen capture (OpenGL ES)** — drag and resize a custom recording frame so alerts and status bars stay out of frame
+- 🎨 **Clean One UI–inspired panel** — great for Samsung Galaxy smartphones (including A, F, and M series models without a built-in recorder) and all Android 7.0–16 devices
+- ⚡ **Quick Settings tile** — launch directly from the notification shade without idling background services
+- 📱 Responsive **portrait & landscape** controls with a subtle floating pause/stop pill
+- 🎙️ Record **internal device audio** (`AudioPlaybackCapture` on Android 10+), **internal + mic**, or **mute** cleanly
+- ⏸️ **Pause & resume** recordings on the fly without starting over
+- 🔒 **Screen lock continuity** — automatically saves segments when the screen locks and stitches them cleanly into one MP4 upon resume
+- 🕒 Built-in **3-second countdown** before recording begins
+- 📁 Saves offline straight to **`Movies/Screen Recordings`** via Android Scoped Storage (`MediaStore`)
+- 🚫 **100% local & private** — zero ads, zero watermarks, zero analytics SDKs, zero cloud uploads
 
 ---
 
@@ -93,10 +119,11 @@ cd samsung-screen-recorder
 
 ## 🧰 Tech Stack
 
-- **Language:** Java
-- **Min SDK:** 24 (Android 7.0)
-- **Core APIs:** `MediaProjection`, `MediaCodec`, `MediaMuxer`
-- **Architecture:** Standard Android (Activities & Services)
+- **Language:** Pure Java
+- **Compatibility:** Min SDK `24` (Android 7.0) · Target SDK `36` (Android 16)
+- **Video & Cropping:** `MediaProjection`, Hardware `MediaCodec` (AVC), `OpenGL ES` GPU partial cropping, `MediaMuxer`
+- **Audio & Storage:** `AudioPlaybackCapture` (`Android 10+`), `AudioRecord`, Scoped Storage (`MediaStore` → `Movies/Screen Recordings`)
+- **Architecture:** Standard Android (`AppCompatActivity`, `TileService`, foreground `Service`) with R8 resource & code shrinking
 
 ---
 
